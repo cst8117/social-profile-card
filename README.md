@@ -1,2 +1,5 @@
-# social-profile-card
-This repository contains the starter files for the Social Profile Card.
+# Social Profile Card
+
+## Objective
+Style the provided HTML for a Profile Card using CSS.
+
